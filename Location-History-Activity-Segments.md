@@ -10,9 +10,9 @@ Viewing the Location Activity Segments (Lines) created by Excavator in QGIS is q
 <img width="1306" alt="Screenshot 2023-12-28 at 13 41 27" src="https://github.com/ichnion/excavator-j/assets/68265868/36f636ac-565f-4486-bfb6-2cf1ffb7df1b">
 
 
-* In the dialog box, set the `Output geometry type` to `Line`, and set the `Geometry expression` to `geom_to_wkt(wkt)`. Finally, press the Run button to create the temporary Line layer.
+* In the dialog box, set the `Output geometry type` to `Line`, and set the `Geometry expression` to `geom_from_wkt(wkt)`. Finally, press the Run button to create the temporary Line layer.
 
-<img width="800" alt="Screenshot 2023-12-28 at 13 46 48" src="https://github.com/ichnion/excavator-j/assets/68265868/b9ba71e5-21f9-4fa5-a81a-a1eb82ec017d">
+<img width="800" alt="Screenshot 2023-12-28 at 14 40 07" src="https://github.com/ichnion/excavator-j/assets/68265868/5210270d-6b92-4fb2-95c2-85aaedb7b0d8">
 
 
 * By this time, the line layer is displayed in the map and can be styled and queried just like any QGIS map layer.
