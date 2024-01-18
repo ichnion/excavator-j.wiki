@@ -5,7 +5,7 @@ done to accomplish this:
 
 
 * Open the created SQLite database, in this case `ichnion.db`, into QGIS using the default browser and choose
-the `google_location_history` table (this is applicable to `google_location_placevisit` as well). 
+the `google_location_history` table (this is applicable to the `google_location_placevisit` and `google_location_activity` tables as well). 
 
 
 * Once the table has been loaded, open the `Processing Toolbox` and choose `Vector Creation` then 
