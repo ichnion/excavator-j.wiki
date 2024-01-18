@@ -5,3 +5,5 @@
 * [Viewing Location Points in QGIS](https://github.com/ichnion/excavator-j/wiki/Location-History-Points)
 
 * [Viewing Location Activity Segments in QGIS](https://github.com/ichnion/excavator-j/wiki/Location-History-Activity-Segments)
+
+* [Exporting Location History Tables from SQLite to PostgreSQL/PostGIS](https://github.com/ichnion/excavator-j/wiki/Exporting-to-PostgreSQL-PostGIS)
