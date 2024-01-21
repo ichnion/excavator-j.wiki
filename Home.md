@@ -1,6 +1,7 @@
 # Welcome to the Excavator-J Wiki!
 
 
+* [Overview of Excavator-J](https://github.com/ichnion/excavator-j/wiki/Overview)
 
 * [Viewing Location Points in QGIS](https://github.com/ichnion/excavator-j/wiki/Location-History-Points)
 
