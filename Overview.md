@@ -8,3 +8,27 @@ The Excavator-J though deals solely with the most recent Google Takeout Location
 
 The original Excavator project was written in the `Rust Programming Language` to create a very robust and very performant application. The downside of this though is that it is necessary to compile the application in every OS and in every computer architecture to produce a native binary (i.e. compile for an Intel cpu based Mac and a M1 cpu Mac). As such, it was decided to re-write the application into the Java programming Language because once a Java Archive (JAR) file containing the application has been created, it will be able to run in any OS and architecture that has a Java Runtime Environment (JRE) installed. 
 
+
+### SQLite
+
+SQLite is a database engine that is small, fast, self-contained, high-reliability, and full-featured. SQLite's file format is cross-platform and its database file has become a standard and is commonly used as containers for data that can be transferred between systems and applications. The Excavator project, along with Excavator-J, writes information found in the Takeout directories into SQLite since the information can be of use for many other software applications. 
+
+* google_location_history
+
+```
+      Column      |            Type             | Collation | Nullable | Default 
+------------------+-----------------------------+-----------+----------+---------
+ id               | integer                     |           | not null | 
+ origin           | text                        |           |          | 
+ platform_type    | text                        |           |          | 
+ form_factor      | text                        |           |          | 
+ source           | text                        |           |          | 
+ activity         | text                        |           |          | 
+ timestamp        | timestamp without time zone |           | not null | 
+ accuracy         | integer                     |           |          | 
+ verticalaccuracy | integer                     |           |          | 
+ altitude         | integer                     |           |          | 
+ lat              | double precision            |           | not null | 
+ lng              | double precision            |           | not null | 
+
+``` 
