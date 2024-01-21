@@ -32,3 +32,51 @@ SQLite is a database engine that is small, fast, self-contained, high-reliabilit
  lng              | double precision            |           | not null | 
 
 ``` 
+
+* google_location_placevisit
+
+```
+          Column          |            Type             | Collation | Nullable | Default 
+--------------------------+-----------------------------+-----------+----------+---------
+ id                       | integer                     |           | not null | 
+ address                  | text                        |           |          | 
+ name                     | text                        |           |          | 
+ lat                      | double precision            |           | not null | 
+ lng                      | double precision            |           | not null | 
+ start_timestamp          | timestamp without time zone |           | not null | 
+ end_timestamp            | timestamp without time zone |           | not null | 
+ edit_confirmation_status | text                        |           |          | 
+ location_confidence      | integer                     |           |          | 
+ place_visit_type         | text                        |           |          | 
+ place_visit_importance   | text                        |           |          | 
+```
+
+* google_location_activity
+
+```
+     Column      |            Type             | Collation | Nullable | Default 
+-----------------+-----------------------------+-----------+----------+---------
+ id              | integer                     |           | not null | 
+ start_timestamp | timestamp without time zone |           |          | 
+ end_timestamp   | timestamp without time zone |           |          | 
+ lat             | double precision            |           | not null | 
+ lng             | double precision            |           | not null | 
+```
+
+* google_location_activitysegment
+
+```
+     Column      |            Type             | Collation | Nullable | Default 
+-----------------+-----------------------------+-----------+----------+---------
+ id              | integer                     |           | not null | 
+ start_timestamp | timestamp without time zone |           | not null | 
+ end_timestamp   | timestamp without time zone |           | not null | 
+ start_lat       | double precision            |           | not null | 
+ start_lng       | double precision            |           | not null | 
+ end_lat         | double precision            |           | not null | 
+ end_lng         | double precision            |           | not null | 
+ distance        | integer                     |           |          | 
+ activity_type   | text                        |           |          | 
+ confidence      | text                        |           |          | 
+ wkt             | text                        |           |          | 
+```
