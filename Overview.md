@@ -13,7 +13,10 @@ The original Excavator project was written in the `Rust Programming Language` to
 
 SQLite is a database engine that is small, fast, self-contained, high-reliability, and full-featured. SQLite's file format is cross-platform and its database file has become a standard and is commonly used as containers for data that can be transferred between systems and applications. The Excavator project, along with Excavator-J, writes information found in the Takeout directories into SQLite since the information can be of use for many other software applications. 
 
-* **google_location_history**
+Excavator-J will create and populate the following tables: 
+
+
+* **google_location_history** - populated with data from `Records.json` of the Location History directory
 
 ```
       Column      |            Type             | Collation | Nullable | Default 
@@ -33,7 +36,7 @@ SQLite is a database engine that is small, fast, self-contained, high-reliabilit
 
 ``` 
 
-* **google_location_placevisit**
+* **google_location_placevisit** - populated from the different files found in the sub-directories of the `Semantic Location History` directory. 
 
 ```
           Column          |            Type             | Collation | Nullable | Default 
@@ -51,7 +54,7 @@ SQLite is a database engine that is small, fast, self-contained, high-reliabilit
  place_visit_importance   | text                        |           |          | 
 ```
 
-* **google_location_activity**
+* **google_location_activity** - populated from the different files found in the sub-directories of the `Semantic Location History` directory. This table will contain the **_Points_** of the activitySegment data that includes the start and end points as well as the waypointPath. 
 
 ```
      Column      |            Type             | Collation | Nullable | Default 
@@ -63,7 +66,7 @@ SQLite is a database engine that is small, fast, self-contained, high-reliabilit
  lng             | double precision            |           | not null | 
 ```
 
-* **google_location_activitysegment**
+* **google_location_activitysegment** - populated from the different files found in the sub-directories of the `Semantic Location History` directory. This table will contain the data of the activitySegment with an added **_Linestring_** Well Known Text (WKT) that will contain the waypointPath and is stored in the `wkt` column. 
 
 ```
      Column      |            Type             | Collation | Nullable | Default 
