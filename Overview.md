@@ -83,3 +83,35 @@ Excavator-J will create and populate the following tables:
  confidence      | text                        |           |          | 
  wkt             | text                        |           |          | 
 ```
+
+### Usage
+
+To use the Excavator-J, download first and extract the Google Takeout directory, which can be gotten (here)[takeout.google.com]. Download next the latest Excavator-J JAR file from this projects Release page. A Java Runtime Environment (JRE) or a Java Development Kit (JDK) has to be installed as pre-requisite. 
+
+The Excavator-J can be run in this manner: 
+
+```
+java -jar excavator.jar
+```
+
+which will display the list of parameters:
+
+```
+usage: excavator [opts]
+ -d,--outputDB <arg>   sqlite3 output file.
+ -h,--help             Help
+ -i,--inputDir <arg>   Takeout directory
+```
+
+Running the application with these parameters: 
+
+```
+java -jar excavator.jar -i ./Takeout -d ichnion.db
+```
+
+will let Excavator-J traverse through the Takeout directory and create and populate tables into the ichnion.db SQLite database file. 
+
+
+### Note
+
+If there are any missing information in the Location History data that was not included in the extraction process, do create an `Issue` in this project page and it will be addressed as soon as possible. 
