@@ -15,8 +15,26 @@ SQLite is a database engine that is small, fast, self-contained, high-reliabilit
 
 Excavator-J will create and populate the following tables: 
 
+* **google_location_history** - this is a legacy table for compatibility with previously made Jupyter Notebooks. The data is populated from a combination of the `Records.json` and the Semantic Data's `place_visit` data. **Note** that the timestamp is in millisecond, which is again for backward compatibility.
 
-* **google_location_history** - populated with data from `Records.json` of the Location History directory
+```
+      Column      |       Type       | Collation | Nullable | Default 
+------------------+------------------+-----------+----------+---------
+ id               | integer          |           | not null | 
+ source           | text             |           |          | 
+ activity         | text             |           |          | 
+ address          | text             |           |          | 
+ place_name       | text             |           |          | 
+ timestamp_msec   | bigint           |           | not null | 
+ accuracy         | integer          |           |          | 
+ verticalaccuracy | integer          |           |          | 
+ altitude         | integer          |           |          | 
+ lat              | double precision |           | not null | 
+ lng              | double precision |           | not null | 
+```
+
+
+* **google_location_history_updated** - populated with data from `Records.json` of the Location History directory
 
 ```
       Column      |            Type             | Collation | Nullable | Default 
