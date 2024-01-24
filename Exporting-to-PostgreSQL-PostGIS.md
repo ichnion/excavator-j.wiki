@@ -41,6 +41,12 @@ ichnion=# create extension postgis;
 alter table google_location_history add column geom geometry('POINT',4326);
 ```
 
+* Create a Geometry Column to the imported `google_location_history_updated` table
+
+```sql
+alter table google_location_history add column geom geometry('POINT',4326);
+```
+
 * Add the Points data contained in the `lat`,`lng` columns into the created Geometry column
 
 ```sql
