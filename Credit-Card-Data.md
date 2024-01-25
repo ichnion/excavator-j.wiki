@@ -16,11 +16,20 @@ For Pre-paid cards such as `Suica`, there are mobile apps that are able to extra
 
 ### Importing the CSV data into PostgreSQL
 
+Once the payment history has been downloaded in a CSV file, the data can be imported into PostgreSQL database using the `\copy` command after a table has been created to contain the CSV data. 
 
+Below is a SQL example on how to create a table to contain the data and import the Suica payment history CSV file into a PostgreSQL database. 
 
 ```sql
-drop table if exists suica;
-create table suica (
+--
+-- Dropping table if exists
+--
+DROP TABLE IF EXISTS suica;
+
+--
+-- Creating a Suica table to contain the CSV data
+--
+CREATE TABLE suica (
  連番 text,
  日付 timestamp,
  出金 numeric,
@@ -37,5 +46,11 @@ create table suica (
  カード識別子 text
 );
 
+--
+-- Importing the CSV from the file Suica.csv into the created table
+--
 \copy suica from Suica.csv HEADER DELIMITER ',' CSV;
 ```
+
+Now once it is in the table format, the Payment history can be linked with the Location History via `timestamp` for example, and be visualized in QGIS where various thematic maps can be created with the linked data to provide analytics. 
+
